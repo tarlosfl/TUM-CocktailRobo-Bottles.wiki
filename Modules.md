@@ -18,7 +18,9 @@ https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/2454eb62-19
 # 3_pour_bottle_modular_input.urp
 
 Moves from behind bottle position under the bottle and puts down the glass on the table. Then it pours the dispenser Robo-Input-2 times, picks the glass up again, and moves back on line behind the bottle. 
-Video shows input [[1,2][0,1]], i.e. pouring bottle 1 twice, and bottle 0 once.
+
+Above procedure will be performed for each bottle specified.
+The video shows input [[1,2][0,1]], i.e. pouring bottle 1 twice, and bottle 0 once.
 
 https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/c880d0a3-d442-48a5-a029-5bc442c451c3
 
