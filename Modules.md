@@ -41,7 +41,10 @@ https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/66f8d055-f2
 # Programmatic Remarks
 
 ## Modular Design
-Given the specified _ingredients_ parameter, i.e. bottle_number and number_of_shots, the process follows a modular design. This is achieved by using the bottle_number, i.e. Robo-In-1, to specify the x coordinate. Specifically, it is used to declare the robo variables _bhd_bottle_ and _undr_bottle_ by subtracting bottle_number-times the distance between the dispenser (0.107m) from the most right (bottle 0) x-coordinate.
+Given the specified _ingredients_ parameter, i.e. bottle_number and number_of_shots, the process follows a modular design. This is achieved by using the bottle_number, i.e. Robo-In-1, to specify the x coordinate. 
+
+Specifically, it is used to declare the robo variables _bhd_bottle_ and _undr_bottle_ by subtracting bottle_number-times the distance between the dispenser (0.107m) from the most right (bottle 0) x-coordinate.
+
 Having these two variables in place, further movements, such as putting down and picking up the glass as well as the dispensing, remain the same except for one edge case described in the following. 
 
 ## Edge case 
