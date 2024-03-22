@@ -14,8 +14,21 @@ https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/2454eb62-19
 
 # 3_pour_bottle_modular_input.urp
 
+Moves from behind bottle position under the bottle and puts down the glass on the table. Then it pours the dispenser Robo-Input-2 times, picks the glass up again, and moves back on line behind the bottle. 
+Video shows input [[1,2][0,1]], i.e. pouring bottle 1 twice, and bottle 0 once.
+
 https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/c880d0a3-d442-48a5-a029-5bc442c451c3
 
 ![IMG_2787](https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/48607a9e-44d0-41fc-aa7f-aca7f40884a3)
 ![IMG_2788](https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/7f53e34e-658b-49da-80ee-03666ef14494)
 ![IMG_2789](https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/ad7f6c11-f07e-4f47-88d9-438bd638b9a8)
+
+# 4_back_to_x.urp
+
+Moves grabbed glas from line behind bottles to x-mark.
+
+
+https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/66f8d055-f2b5-406a-9801-26f9e3401133
+
+
+![4_move_to_x](https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/e66b135e-8baa-42eb-b516-f8b6a1d0063a)
