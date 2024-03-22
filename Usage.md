@@ -17,5 +17,5 @@ Each inner list [bottle_number, number_of_shots] represents a pair of values:
 - Two shots from bottle number 1
 - One shot from bottle number 0
 
-*Starting & end position* = grabbed glas at x-mark 
+**Starting & end position** = grabbed glas at x-mark 
 
