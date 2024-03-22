@@ -9,7 +9,7 @@ Each inner list [bottle_number, number_of_shots] represents a pair of values:
 - bottle_number: The number assigned to the bottle from which shots are dispensed (0-4). Number right to left from front-view (see labels below)
 - number_of_shots: The quantity of shots dispensed from the corresponding bottle (positiv integer).
 
-![IMG_2791](https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/e0a6a9da-6071-459c-9c12-f86f7726851f) 
+![IMG_2791](https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/8c73d33c-7cb6-4106-a669-84ae006831bb)
 
 
 **Example**: _ingredients_ = [ [1,2], [0,1] ]
