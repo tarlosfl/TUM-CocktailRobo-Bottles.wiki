@@ -1,0 +1,9 @@
+Below you find where and what to call to pour liquids from the bottle dispenser. 
+
+# CPEE Model
+CPEE model pour_bottles.xml in process hub folder for [TUM-Prak-23-WS](https://cpee.org/hub/?stage=development&dir=Teaching.dir/Prak.dir/TUM-Prak-23-WS.dir/). 
+
+2d-array input _ingredients_ 
+Each inner list [bottle_number, number_of_shots] represents a pair of values:
+- bottle_number: The number assigned to the bottle from which shots are dispensed (0-4). Number right to left from front-view (see labels below)
+- number_of_shots: The quantity of shots dispensed from the corresponding bottle (positiv integer).
