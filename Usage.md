@@ -8,6 +8,8 @@ CPEE model **_pour_bottles.xml_** in process hub folder for [TUM-Prak-23-WS](htt
 Each inner list [bottle_number, number_of_shots] represents a pair of values:
 - bottle_number: The number assigned to the bottle from which shots are dispensed (0-4). Number right to left from front-view (see labels below)
 - number_of_shots: The quantity of shots dispensed from the corresponding bottle (positiv integer).
+![labeled bottles](https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/378d287f-d12f-4095-a366-dc4ca9cc1462)
+
 
 ![labeled bottles](https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/8792a55a-5e9f-457d-a1bf-6292ccdbe581)
 
