@@ -1,4 +1,5 @@
-This page lists the four robo modules, each responsible for one subtask within the pour bottle process. Videos show what the task looks like and screenshots detail the .urp file. 
+This page lists the four robo modules used to define subtask within the pour bottle process. Videos show what the task looks like and screenshots detail the .urp file. 
+The end details programmatic remarks. 
 
 # 1_home_to_centre.urp
 
@@ -34,3 +35,12 @@ https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/66f8d055-f2
 
 
 ![4_move_to_x](https://github.com/tarlosfl/TUM-CocktailRobo-Bottles/assets/46955740/e66b135e-8baa-42eb-b516-f8b6a1d0063a)
+
+# Programmatic Remarks
+
+## Modular Design
+Given the specified _ingredients_ parameter, i.e. bottle_number and number_of_shots, the process follows a modular design. This is achieved by using the bottle_number, i.e. Robo-In-1, to specify the x coordinate. Specifically, it is used to declare the robo variables _bhd_bottle_ and _undr_bottle_ by subtracting bottle_number-times the distance between the dispenser (0.107m) from the most right (bottle 0) x-coordinate.
+Having these two variables in place, further movements, such as putting down and picking up the glass as well as the dispensing, remain the same except for one edge case described in the following. 
+
+## Edge case 
+Bottle number 0 being at the longest distance from the robo center and close to the mounted mixer requires one edge case handling. As the dispensing is not possible in a straight pull, a diagonal pull is performed for this bottle which is handled by if statements in the .urp programm.
